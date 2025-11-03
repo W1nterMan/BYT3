@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BYT3_shapes", "BYT3_shapes\BYT3_shapes.csproj", "{9877C32D-EAAE-4C70-A8CE-6AD5DE7A7070}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BYT3_calculator", "BYT3_calculator\BYT3_calculator.csproj", "{27559670-FBCC-4B20-A33A-7EFC0DF24689}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BYT3_calculator_tests", "BYT3_calculator_tests\BYT3_calculator_tests.csproj", "{197AE984-C132-4BC7-843C-39AF6C8B7F16}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BYT3_shapes_tests", "BYT3_shapes_tests\BYT3_shapes_tests.csproj", "{E71BA0D2-A4CF-4DD6-BDE9-C5C05DECCC3C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9877C32D-EAAE-4C70-A8CE-6AD5DE7A7070}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9877C32D-EAAE-4C70-A8CE-6AD5DE7A7070}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9877C32D-EAAE-4C70-A8CE-6AD5DE7A7070}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9877C32D-EAAE-4C70-A8CE-6AD5DE7A7070}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27559670-FBCC-4B20-A33A-7EFC0DF24689}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27559670-FBCC-4B20-A33A-7EFC0DF24689}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27559670-FBCC-4B20-A33A-7EFC0DF24689}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27559670-FBCC-4B20-A33A-7EFC0DF24689}.Release|Any CPU.Build.0 = Release|Any CPU
+		{197AE984-C132-4BC7-843C-39AF6C8B7F16}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{197AE984-C132-4BC7-843C-39AF6C8B7F16}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{197AE984-C132-4BC7-843C-39AF6C8B7F16}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{197AE984-C132-4BC7-843C-39AF6C8B7F16}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E71BA0D2-A4CF-4DD6-BDE9-C5C05DECCC3C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E71BA0D2-A4CF-4DD6-BDE9-C5C05DECCC3C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E71BA0D2-A4CF-4DD6-BDE9-C5C05DECCC3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E71BA0D2-A4CF-4DD6-BDE9-C5C05DECCC3C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
